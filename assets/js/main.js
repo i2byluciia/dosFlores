@@ -434,20 +434,52 @@
     var visor = document.createElement('dialog');
     visor.className = 'visor';
     visor.setAttribute('aria-label', 'Foto ampliada');
+    var flecha = function (clase, etiqueta, d) {
+      return '<button class="visor__flecha ' + clase + '" type="button" aria-label="' + etiqueta + '">' +
+        '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + d + '"/></svg></button>';
+    };
     visor.innerHTML =
       '<button class="visor__cerrar" type="button" aria-label="Cerrar">' +
       '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>' +
-      '</button><img class="visor__img" alt="">';
+      '</button><img class="visor__img" alt="">' +
+      flecha('visor__flecha--ant', 'Foto anterior', 'M15 5l-7 7 7 7') +
+      flecha('visor__flecha--sig', 'Foto siguiente', 'M9 5l7 7-7 7');
     document.body.appendChild(visor);
     var visorImg = visor.querySelector('.visor__img');
 
-    ampliables.forEach(function (btn) {
+    // Flechas (y teclas ← → o deslizar en el móvil) para pasar de una foto a otra.
+    // Solo aparecen si en la página hay más de una foto ampliable.
+    var lista = Array.prototype.slice.call(ampliables);
+    var actual = 0;
+    var mostrar = function (i) {
+      actual = (i + lista.length) % lista.length;
+      var btn = lista[actual];
+      var oscuro = currentTheme() === 'dark' && btn.getAttribute('data-ampliar-oscuro');
+      visorImg.src = oscuro || btn.getAttribute('data-ampliar');
+      visorImg.alt = btn.getAttribute('data-ampliar-alt') || '';
+    };
+    if (lista.length < 2) visor.classList.add('visor--una');
+
+    lista.forEach(function (btn, i) {
       btn.addEventListener('click', function () {
-        var oscuro = currentTheme() === 'dark' && btn.getAttribute('data-ampliar-oscuro');
-        visorImg.src = oscuro || btn.getAttribute('data-ampliar');
-        visorImg.alt = btn.getAttribute('data-ampliar-alt') || '';
+        mostrar(i);
         visor.showModal();
       });
+    });
+
+    visor.querySelector('.visor__flecha--ant').addEventListener('click', function () { mostrar(actual - 1); });
+    visor.querySelector('.visor__flecha--sig').addEventListener('click', function () { mostrar(actual + 1); });
+    visor.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowLeft') { e.preventDefault(); mostrar(actual - 1); }
+      if (e.key === 'ArrowRight') { e.preventDefault(); mostrar(actual + 1); }
+    });
+    var inicioX = null;
+    visor.addEventListener('touchstart', function (e) { inicioX = e.touches[0].clientX; }, { passive: true });
+    visor.addEventListener('touchend', function (e) {
+      if (inicioX === null) return;
+      var dx = e.changedTouches[0].clientX - inicioX;
+      if (Math.abs(dx) > 40) mostrar(actual + (dx < 0 ? 1 : -1));
+      inicioX = null;
     });
 
     visor.querySelector('.visor__cerrar').addEventListener('click', function () { visor.close(); });

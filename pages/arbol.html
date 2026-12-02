@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Árbol de Navidad, vela decorativa · Dos Flores</title>
-  <meta name="description" content="Árbol de Navidad, vela decorativa artesanal de la colección Navidad de Dos Flores: cera de soja y coco y mecha de madera, con aroma a mazapán.">
+  <meta name="description" content="Árbol de Navidad, vela decorativa artesanal de la colección Navidad de Dos Flores: cera de soja y mecha de algodón, con aroma a mazapán.">
   <!-- Dirección "oficial" de esta página para Google (cambiadla si pasáis a dominio propio) -->
   <link rel="canonical" href="https://dosfloresaromas.es/pages/arbol-navidad.html">
   <!-- Vista previa al compartir el enlace (WhatsApp, Instagram, Facebook…): protocolo Open Graph.
@@ -14,7 +14,7 @@
   <meta property="og:site_name" content="Dos Flores">
   <meta property="og:locale" content="es_ES">
   <meta property="og:title" content="Árbol de Navidad, vela decorativa · Dos Flores">
-  <meta property="og:description" content="Árbol de Navidad, vela decorativa artesanal de la colección Navidad de Dos Flores: cera de soja y coco y mecha de madera, con aroma a mazapán.">
+  <meta property="og:description" content="Árbol de Navidad, vela decorativa artesanal de la colección Navidad de Dos Flores: cera de soja y mecha de algodón, con aroma a mazapán.">
   <meta property="og:url" content="https://dosfloresaromas.es/pages/arbol.html">
   <meta property="og:image" content="https://dosfloresaromas.es/assets/img/og-image.jpg">
   <meta property="og:image:width" content="1200">
@@ -113,20 +113,42 @@
 
         <!-- Galería: foto principal (vela apagada) y miniaturas (encendida, detalle, tamaño en la mano…) -->
         <div class="producto__galeria">
-          <!-- PENDIENTE: fotos del Árbol. Cuando las tengáis, copiad la galería de mazapan.html
-               y cambiad las rutas a assets/img/velas/arbol/ (arbol.webp, arbol-encendida.webp, -1, -2…). -->
-          <div class="producto__foto candle-photo foto-pendiente">
-            <img class="foto-pendiente__marca" src="../assets/img/logo.svg" alt="" width="64" height="64">
-            <span class="foto-pendiente__aviso">Fotografía próximamente</span>
+          <!-- Foto principal: al pulsarla se abre en grande (visor de fotos en main.js, sección 6).
+               Apagada en modo claro y encendida en modo oscuro (las cambia el CSS). Las encendidas
+               están hechas con Gemini a partir de las fotos reales.
+               Originales en flores/Fotos/Velas/Arbol_de_Navidad/ (arbol = PC020079, arbol-1 = PC020088, arbol-2 = PC020091; arbol y arbol-1 con el fondo ampliado a cuadrado con Gemini). -->
+          <button class="producto__ampliar" type="button" aria-label="Ampliar la foto del Árbol de Navidad"
+                  data-ampliar="../assets/img/velas/arbol/arbol-1200.webp" data-ampliar-oscuro="../assets/img/velas/arbol/arbol-encendida-1200.webp" data-ampliar-alt="Vela Árbol de Navidad de Dos Flores: vela decorativa de cera blanca con forma de abeto de pisos">
+            <span class="producto__foto candle-photo">
+              <img class="vela--apagada" src="../assets/img/velas/arbol/arbol-600.webp" srcset="../assets/img/velas/arbol/arbol-600.webp 600w, ../assets/img/velas/arbol/arbol-1200.webp 1200w" sizes="(min-width: 64rem) 34rem, 92vw" alt="Vela Árbol de Navidad de Dos Flores: vela decorativa de cera blanca con forma de abeto de pisos" width="1200" height="1200">
+              <img class="vela--encendida" src="../assets/img/velas/arbol/arbol-encendida-600.webp" srcset="../assets/img/velas/arbol/arbol-encendida-600.webp 600w, ../assets/img/velas/arbol/arbol-encendida-1200.webp 1200w" sizes="(min-width: 64rem) 34rem, 92vw" alt="" width="1200" height="1200">
+            </span>
+            <span class="producto__lupa" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5M11 8v6M8 11h6"/></svg></span>
+          </button>
+          <div class="producto__miniaturas">
+            <button class="producto__ampliar" type="button" aria-label="Ampliar esta foto"
+                    data-ampliar="../assets/img/velas/arbol/arbol-1-1200.webp" data-ampliar-oscuro="../assets/img/velas/arbol/arbol-1-encendida-1200.webp" data-ampliar-alt="Los dos tamaños del Árbol de Navidad de Dos Flores, el pequeño y el grande, uno al lado del otro">
+              <span class="producto__foto candle-photo">
+                <img class="vela--apagada" src="../assets/img/velas/arbol/arbol-1-600.webp" srcset="../assets/img/velas/arbol/arbol-1-600.webp 600w, ../assets/img/velas/arbol/arbol-1-1200.webp 1200w" sizes="(min-width: 64rem) 34rem, 92vw" alt="Los dos tamaños del Árbol de Navidad de Dos Flores, el pequeño y el grande, uno al lado del otro" width="1200" height="1200" loading="lazy">
+                <img class="vela--encendida" src="../assets/img/velas/arbol/arbol-1-encendida-600.webp" srcset="../assets/img/velas/arbol/arbol-1-encendida-600.webp 600w, ../assets/img/velas/arbol/arbol-1-encendida-1200.webp 1200w" sizes="(min-width: 64rem) 34rem, 92vw" alt="" width="1200" height="1200" loading="lazy">
+              </span>
+            </button>
+            <button class="producto__ampliar" type="button" aria-label="Ampliar esta foto"
+                    data-ampliar="../assets/img/velas/arbol/arbol-2-1200.webp" data-ampliar-oscuro="../assets/img/velas/arbol/arbol-2-encendida-1200.webp" data-ampliar-alt="Detalle de los pisos de los dos tamaños del Árbol de Navidad de Dos Flores">
+              <span class="producto__foto candle-photo">
+                <img class="vela--apagada" src="../assets/img/velas/arbol/arbol-2-600.webp" srcset="../assets/img/velas/arbol/arbol-2-600.webp 600w, ../assets/img/velas/arbol/arbol-2-1200.webp 1200w" sizes="(min-width: 64rem) 34rem, 92vw" alt="Detalle de los pisos de los dos tamaños del Árbol de Navidad de Dos Flores" width="1200" height="1200" loading="lazy">
+                <img class="vela--encendida" src="../assets/img/velas/arbol/arbol-2-encendida-600.webp" srcset="../assets/img/velas/arbol/arbol-2-encendida-600.webp 600w, ../assets/img/velas/arbol/arbol-2-encendida-1200.webp 1200w" sizes="(min-width: 64rem) 34rem, 92vw" alt="" width="1200" height="1200" loading="lazy">
+              </span>
+            </button>
           </div>
         </div>
 
         <div class="producto__info">
           <p class="card__tag">Colección Navidad</p>
           <h1 id="producto-titulo" class="producto__nombre">Árbol de Navidad</h1>
-          <p class="producto__precio">Precio: <span class="pendiente">[PENDIENTE: precio]</span></p>
+          <p class="producto__precio">Precio: 5€ (grande) · 4€ (pequeño)</p>
           <p class="producto__disponible">Disponible</p>
-          <p class="producto__desc"><span class="pendiente">[PENDIENTE: descripción del Árbol de Navidad]</span> Aroma a mazapán.</p>
+          <p class="producto__desc">Un pequeño abeto de cera blanca, hecho a mano en molde, con el dulce aroma del mazapán. Perfecto para decorar la mesa o la estantería en Navidad y encenderlo en las noches más especiales. Hay dos tamaños: grande y pequeño.</p>
 
           <div class="producto__acciones">
             <a class="btn" href="https://www.instagram.com/dosfloresaromas/" data-ig-dm target="_blank" rel="noopener noreferrer">Pedir por Instagram</a>
@@ -142,11 +164,11 @@
           <h2 class="producto__subtitulo">Detalles</h2>
           <dl class="producto__datos">
             <dt>Formato</dt><dd>Vela decorativa hecha en molde, sin envase</dd>
-            <dt>Peso neto</dt><dd><span class="pendiente">[PENDIENTE: peso]</span></dd>
-            <dt>Medidas</dt><dd><span class="pendiente">[PENDIENTE: alto × ancho]</span></dd>
-            <dt>Cera</dt><dd>Soja y coco</dd>
-            <dt>Mecha</dt><dd>De madera</dd>
-            <dt>Duración aproximada</dt><dd><span class="pendiente">[PENDIENTE: horas, según la prueba de quemado]</span></dd>
+            <dt>Peso neto</dt><dd>170 g (grande) · 90 g (pequeño)</dd>
+            <dt>Medidas</dt><dd>Grande: 9 cm de alto × 7 cm de ancho · Pequeño: 7 cm de alto × 6 cm de ancho (aprox.)</dd>
+            <dt>Cera</dt><dd>Soja (cera para velas de molde)</dd>
+            <dt>Mecha</dt><dd>De algodón trenzado</dd>
+            <dt>Duración aproximada</dt><dd>Grande: unas 25 horas · Pequeño: unas 15 horas</dd>
           </dl>
 
           <h2 class="producto__subtitulo">Uso y seguridad</h2>

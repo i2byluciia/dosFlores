@@ -1199,12 +1199,37 @@ a {
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
 }
 
-.producto__miniaturas {
+/* Flechas del visor para pasar a la foto anterior / siguiente (las crea main.js) */
+.visor__flecha {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--color-fondo);
+  color: var(--color-morado-oscuro);
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+  opacity: 0.9;
+}
+.visor__flecha:hover { opacity: 1; }
+.visor__flecha--ant { left: 0.6rem; }
+.visor__flecha--sig { right: 0.6rem; }
+.visor--una .visor__flecha { display: none; }
+
+/* Miniaturas: cada una ocupa un tercio del ancho y van centradas (con 2 fotos no queda un hueco a la derecha).
+   Son botones .producto__ampliar: al pulsarlas se abren en grande en el visor. */
+.producto__miniaturas {
+  display: flex;
+  justify-content: center;
   gap: var(--espacio-xs);
   margin-top: var(--espacio-xs);
 }
+.producto__miniaturas > * { flex: 0 0 calc((100% - 2 * var(--espacio-xs)) / 3); }
 .producto__miniaturas .foto-pendiente__aviso { font-size: 0.6rem; letter-spacing: 0.06em; }
 
 .producto__nombre { font-size: clamp(2.2rem, 6vw, 3rem); margin-bottom: var(--espacio-xs); }
