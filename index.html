@@ -31,7 +31,7 @@
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
   <link rel="icon" type="image/svg+xml" href="assets/img/favicon_negro.svg" media="(prefers-color-scheme: light)">
   <link rel="icon" type="image/svg+xml" href="assets/img/favicon_blanco.svg" media="(prefers-color-scheme: dark)">
-  <!-- Icono para la pantalla de inicio del iPhone (180x180 px, hecho a partir de Logo/RedesSociales_Logo.png) -->
+  <!-- Icono para la pantalla de inicio del iPhone (180x180 px, hecho a partir de flores/Marca/Logo/RedesSociales_Logo.png) -->
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 
   <!-- Tipografías alojadas en la propia web (assets/fonts/).
@@ -109,7 +109,7 @@
            (960, 1600 y 2752 px de ancho): con srcset el navegador descarga solo el que necesita.
            sizes: en pantallas más estrechas que la foto (móvil en vertical) la foto se amplía
            hasta ocupar el alto, así que se muestra a 179vh de ancho; si no, a 100vw.
-           Los JPG originales están fuera de la web, en flores/Fotos_originales/inicio/. -->
+           Los JPG originales están fuera de la web, en flores/Fotos/Web/inicio/. -->
       <img class="hero__bg hero__bg--claro"
            src="assets/img/inicio/hero_claro-1600.webp"
            srcset="assets/img/inicio/hero_claro-960.webp 960w, assets/img/inicio/hero_claro-1600.webp 1600w, assets/img/inicio/hero_claro-2752.webp 2752w"
@@ -154,10 +154,24 @@
         <div class="carousel__viewport" tabindex="0">
           <div class="carousel__track">
 
-          <article class="slide" role="group" aria-roledescription="diapositiva" aria-label="2 de 2">
+          <article class="slide" role="group" aria-roledescription="diapositiva" aria-label="1 de 3">
+            <!-- PENDIENTE: fotos del Árbol (assets/img/velas/arbol/arbol.webp y arbol-encendida.webp) -->
             <div class="slide__media candle-photo foto-pendiente">
-              <img class="vela--apagada" src="assets/img/velas/jengibre/galleta-jengibre.webp" srcset="assets/img/velas/jengibre/galleta-jengibre.webp 600w, assets/img/velas/jengibre/galleta-jengibre.webp 1200w" sizes="(min-width: 64rem) 22rem, (min-width: 48rem) 45vw, 90vw" alt="Vela Galleta Jengibre: vaso de cristal con galleta de cera jengibre y mecha de madera" width="600" height="600" loading="lazy">
-              <img class="vela--encendida" src="assets/img/velas/jengibre/galleta-jengibre-encendida.webp" srcset="assets/img/velas/jengibre/galleta-jengibre-encendida.webp 600w, assets/img/velas/jengibre/galleta-jengibre-encendida.webp 1200w" sizes="(min-width: 64rem) 22rem, (min-width: 48rem) 45vw, 90vw" alt="" width="600" height="600" loading="lazy">
+              <img class="foto-pendiente__marca" src="assets/img/logo.svg" alt="" width="64" height="64">
+              <span class="foto-pendiente__aviso">Fotografía próximamente</span>
+            </div>
+            <div class="slide__body">
+              <p class="slide__tag">Colección Navidad</p>
+              <h3 class="slide__title">Árbol de Navidad</h3>
+              <p class="slide__text">Aroma a mazapán.</p>
+              <a class="btn btn--outline" href="pages/coleccion.html#navidad">Ver colección<span class="visually-hidden"> Navidad</span></a>
+            </div>
+          </article>
+
+          <article class="slide" role="group" aria-roledescription="diapositiva" aria-label="2 de 3">
+            <div class="slide__media candle-photo">
+              <img class="vela--apagada" src="assets/img/velas/jengibre/galleta-jengibre-600.webp" srcset="assets/img/velas/jengibre/galleta-jengibre-600.webp 600w, assets/img/velas/jengibre/galleta-jengibre-1200.webp 1200w" sizes="(min-width: 64rem) 22rem, (min-width: 48rem) 45vw, 90vw" alt="Vela Galleta de Jengibre de Dos Flores: lata roja con ramitas de pino sobre la cera y mecha de madera" width="600" height="600" loading="lazy">
+              <img class="vela--encendida" src="assets/img/velas/jengibre/galleta-jengibre-encendida-600.webp" srcset="assets/img/velas/jengibre/galleta-jengibre-encendida-600.webp 600w, assets/img/velas/jengibre/galleta-jengibre-encendida-1200.webp 1200w" sizes="(min-width: 64rem) 22rem, (min-width: 48rem) 45vw, 90vw" alt="" width="600" height="600" loading="lazy">
             </div>
             <div class="slide__body">
               <p class="slide__tag">Colección Navidad</p>
@@ -167,10 +181,10 @@
             </div>
           </article>
 
-          <article class="slide" role="group" aria-roledescription="diapositiva" aria-label="2 de 2">
-            <div class="slide__media candle-photo foto-pendiente">
-              <img class="vela--apagada" src="assets/img/velas/mazapan/mazapan.webp" srcset="assets/img/velas/mazapan/mazapan.webp 600w, assets/img/velas/mazapan/mazapan.webp 1200w" sizes="(min-width: 64rem) 22rem, (min-width: 48rem) 45vw, 90vw" alt="Vela Mazapán de Dos Flores: tarro metálico con ramitas de pino y mecha de madera" width="600" height="600" loading="lazy">
-              <img class="vela--encendida" src="assets/img/velas/mazapan/mazapan-encendida.webp" srcset="assets/img/velas/mazapan/mazapan-encendida.webp 600w, assets/img/velas/mazapan/mazapan-encendida.webp 1200w" sizes="(min-width: 64rem) 22rem, (min-width: 48rem) 45vw, 90vw" alt="" width="600" height="600" loading="lazy">
+          <article class="slide" role="group" aria-roledescription="diapositiva" aria-label="3 de 3">
+            <div class="slide__media candle-photo">
+              <img class="vela--apagada" src="assets/img/velas/mazapan/mazapan-600.webp" srcset="assets/img/velas/mazapan/mazapan-600.webp 600w, assets/img/velas/mazapan/mazapan-1200.webp 1200w" sizes="(min-width: 64rem) 22rem, (min-width: 48rem) 45vw, 90vw" alt="Vela Mazapán de Dos Flores: lata dorada con purpurina dorada sobre la cera y mecha de madera" width="600" height="600" loading="lazy">
+              <img class="vela--encendida" src="assets/img/velas/mazapan/mazapan-encendida-600.webp" srcset="assets/img/velas/mazapan/mazapan-encendida-600.webp 600w, assets/img/velas/mazapan/mazapan-encendida-1200.webp 1200w" sizes="(min-width: 64rem) 22rem, (min-width: 48rem) 45vw, 90vw" alt="" width="600" height="600" loading="lazy">
             </div>
             <div class="slide__body">
               <p class="slide__tag">Colección Navidad</p>
@@ -295,11 +309,13 @@
       <h2 id="catalogo-titulo" class="section-title">Explorar colecciones</h2>
 
       <!-- Colecciones de temporada (primavera, verano, otoño, invierno) -->
+      <!-- Sin colecciones de temporada ahora mismo: grupo oculto. Para volver a mostrarlo, quita este comentario
+           y cambia los "<!~~" y "~~>" de dentro por los símbolos normales de comentario.
       <div id="estacionales" class="catalog__group">
         <h3 class="catalog__group-title">De temporada</h3>
         <ul class="catalog__grid">
 
-        <!--<li class="card">
+        <!~~<li class="card">
           <article>
             <div class="card__media candle-photo">
               <img class="vela--apagada" src="assets/img/velas/caramelo-cremoso-600.webp" srcset="assets/img/velas/caramelo-cremoso-600.webp 600w, assets/img/velas/caramelo-cremoso-1200.webp 1200w" sizes="(min-width: 64rem) 22rem, (min-width: 48rem) 45vw, 90vw" alt="Vela Caramelo Cremoso de Dos Flores: vaso de cristal con dos caramelos de cera naranja y mecha de madera" width="600" height="600" loading="lazy">
@@ -308,10 +324,11 @@
             <h4 class="card__title">Otoño</h4>
             <a class="btn btn--outline" href="pages/coleccion.html#otono">Ver colección<span class="visually-hidden"> Otoño</span></a>
           </article>
-        </li> -->
+        </li> ~~>
 
         </ul>
       </div>
+      -->
 
       <!-- Colecciones especiales (Halloween, Navidad, San Valentín, Semana Santa…) -->
       <div id="limitadas" class="catalog__group">
@@ -320,23 +337,31 @@
 
         <li class="card">
           <article>
-            <!-- PENDIENTE: foto de portada (navidad-apagada.webp / navidad-encendida.webp) -->
-            <div class="card__media candle-photo">
-              <img class="vela--apagada" src="assets/img/velas/jengibre/galleta-jengibre.webp" srcset="assets/img/velas/jengibre/galleta-jengibre.webp 600w, assets/img/velas/jengibre/galleta-jengibre.webp 1200w" sizes="(min-width: 64rem) 22rem, (min-width: 48rem) 45vw, 90vw" alt="Vela Galleta Jengibre: vaso de cristal con galleta de cera jengibre y mecha de madera" width="600" height="600" loading="lazy">
-              <img class="vela--encendida" src="assets/img/velas/jengibre/galleta-jengibre-encendida.webp" srcset="assets/img/velas/jengibre/galleta-jengibre-encendida.webp 600w, assets/img/velas/jengibre/galleta-jengibre-encendida.webp 1200w" sizes="(min-width: 64rem) 22rem, (min-width: 48rem) 45vw, 90vw" alt="" width="600" height="600" loading="lazy">
+                        <div class="card__media candle-photo">
+              <img class="vela--apagada" src="assets/img/velas/jengibre/galleta-jengibre-600.webp" srcset="assets/img/velas/jengibre/galleta-jengibre-600.webp 600w, assets/img/velas/jengibre/galleta-jengibre-1200.webp 1200w" sizes="(min-width: 64rem) 22rem, (min-width: 48rem) 45vw, 90vw" alt="Vela Galleta de Jengibre de Dos Flores: lata roja con ramitas de pino sobre la cera y mecha de madera" width="600" height="600" loading="lazy">
+              <img class="vela--encendida" src="assets/img/velas/jengibre/galleta-jengibre-encendida-600.webp" srcset="assets/img/velas/jengibre/galleta-jengibre-encendida-600.webp 600w, assets/img/velas/jengibre/galleta-jengibre-encendida-1200.webp 1200w" sizes="(min-width: 64rem) 22rem, (min-width: 48rem) 45vw, 90vw" alt="" width="600" height="600" loading="lazy">
             </div>
-            <h4 class="card__title">Navidad</h4>
+            <h4 class="card__title">Galleta de jengibre</h4>
             <a class="btn btn--outline" href="pages/coleccion.html#navidad">Ver colección<span class="visually-hidden"> Navidad</span></a>
           </article>
         </li>
         <li class="card">
           <article>
-            <!-- PENDIENTE: foto de portada (navidad-apagada.webp / navidad-encendida.webp) -->
             <div class="card__media candle-photo">
-              <img class="vela--apagada" src="assets/img/velas/mazapan/mazapan.webp" srcset="assets/img/velas/mazapan/mazapan.webp 600w, assets/img/velas/mazapan/mazapan.webp 1200w" sizes="(min-width: 64rem) 22rem, (min-width: 48rem) 45vw, 90vw" alt="Vela Mazapán de Dos Flores: tarro metálico con ramitas de pino y mecha de madera" width="600" height="600" loading="lazy">
-              <img class="vela--encendida" src="assets/img/velas/mazapan/mazapan-encendida.webp" srcset="assets/img/velas/mazapan/mazapan-encendida.webp 600w, assets/img/velas/mazapan/mazapan-encendida.webp 1200w" sizes="(min-width: 64rem) 22rem, (min-width: 48rem) 45vw, 90vw" alt="" width="600" height="600" loading="lazy">
+              <img class="vela--apagada" src="assets/img/velas/mazapan/mazapan-600.webp" srcset="assets/img/velas/mazapan/mazapan-600.webp 600w, assets/img/velas/mazapan/mazapan-1200.webp 1200w" sizes="(min-width: 64rem) 22rem, (min-width: 48rem) 45vw, 90vw" alt="Vela Mazapán de Dos Flores: lata dorada con purpurina dorada sobre la cera y mecha de madera" width="600" height="600" loading="lazy">
+              <img class="vela--encendida" src="assets/img/velas/mazapan/mazapan-encendida-600.webp" srcset="assets/img/velas/mazapan/mazapan-encendida-600.webp 600w, assets/img/velas/mazapan/mazapan-encendida-1200.webp 1200w" sizes="(min-width: 64rem) 22rem, (min-width: 48rem) 45vw, 90vw" alt="" width="600" height="600" loading="lazy">
             </div>
-            <h4 class="card__title">Navidad</h4>
+            <h4 class="card__title">Mazapán</h4>
+            <a class="btn btn--outline" href="pages/coleccion.html#navidad">Ver colección<span class="visually-hidden"> Navidad</span></a>
+          </article>
+        </li>
+        <li class="card">
+          <article>
+            <div class="card__media candle-photo foto-pendiente">
+              <img class="foto-pendiente__marca" src="assets/img/logo.svg" alt="" width="64" height="64">
+              <span class="foto-pendiente__aviso">Fotografía próximamente</span>
+            </div>
+            <h4 class="card__title">Árbol de navidad</h4>
             <a class="btn btn--outline" href="pages/coleccion.html#navidad">Ver colección<span class="visually-hidden"> Navidad</span></a>
           </article>
         </li>

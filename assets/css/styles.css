@@ -1239,6 +1239,15 @@ a {
 }
 .producto__alergenos,
 .producto__fabricante { font-size: 0.9rem; }
+/* Información de peligro con pictograma (velas clasificadas, p. ej. galleta-jengibre.html) */
+.producto__peligro {
+  display: flex;
+  gap: 0.9rem;
+  align-items: flex-start;
+  margin: var(--espacio-s) 0;
+}
+.producto__pictograma { flex: none; }
+.producto__peligro .producto__alergenos p { margin: 0 0 0.4rem; }
 
 /* Preguntas frecuentes (pages/preguntas-frecuentes.html)
    Cada pregunta es un <details>: se abre y se cierra al pulsarla, sin JavaScript.
