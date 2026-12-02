@@ -112,9 +112,8 @@
            los títulos de grupo: solo se ven en escritorio. Pon solo colecciones que tengan productos. -->
       <nav class="collection-nav" aria-label="Ir a una colección">
         <ul>
-          <!-- Otoño oculto (sin productos ahora):
           <li class="collection-nav__grupo">De temporada</li>
-          <li><a class="chip-link" href="#otono">Otoño</a></li> -->
+          <li><a class="chip-link" href="#otono">Otoño</a></li>
           <li class="collection-nav__grupo">Especiales</li>
           <li><a class="chip-link" href="#navidad">Navidad</a></li>
           <!-- Cuando haya productos que no son de temporada (p. ej. lavanda y vainilla), poned
@@ -152,28 +151,27 @@
          Fotos de velas en assets/img/velas/ (nombre-apagada.webp y nombre-encendida.webp). -->
 
     <!-- Otoño (#otono es el destino del botón "Ver colección" del inicio) -->
-    <!-- <section id="otono" class="collection" aria-labelledby="otono-titulo">
+    <section id="otono" class="collection" aria-labelledby="otono-titulo">
       <div class="collection__inner">
         <p class="collection__grupo">De temporada</p>
         <h2 id="otono-titulo" class="section-title">Otoño</h2>
-    
+
         <ul class="catalog__grid">
           <li class="card" data-tipo="tarro">
             <article>
-              
-              <div class="card__media candle-photo">
-                <img class="vela--apagada" src="../assets/img/velas/caramelo-cremoso-600.webp" srcset="../assets/img/velas/caramelo-cremoso-600.webp 600w, ../assets/img/velas/caramelo-cremoso-1200.webp 1200w" sizes="(min-width: 64rem) 22rem, (min-width: 48rem) 45vw, 90vw" alt="Vela Caramelo Cremoso de Dos Flores: vaso de cristal con dos caramelos de cera naranja y mecha de madera" width="600" height="600" loading="lazy">
-                <img class="vela--encendida" src="../assets/img/velas/caramelo-cremoso-encendida-600.webp" srcset="../assets/img/velas/caramelo-cremoso-encendida-600.webp 600w, ../assets/img/velas/caramelo-cremoso-encendida-1200.webp 1200w" sizes="(min-width: 64rem) 22rem, (min-width: 48rem) 45vw, 90vw" alt="" width="600" height="600" loading="lazy">
+              <!-- PENDIENTE: foto de Caramelo Cremoso en su tarro de escayola -->
+              <div class="card__media candle-photo foto-pendiente">
+                <img class="foto-pendiente__marca" src="../assets/img/logo.svg" alt="" width="64" height="64">
+                <span class="foto-pendiente__aviso">Fotografía próximamente</span>
               </div>
-              <p class="card__tag">Vela en vaso</p>
+              <p class="card__tag">Vela en tarro</p>
               <h3 class="card__title">Caramelo Cremoso</h3>
-              
               <a class="btn btn--outline" href="caramelo-cremoso.html">Ver vela<span class="visually-hidden"> Caramelo Cremoso</span></a>
             </article>
           </li>
         </ul>
       </div>
-    </section> -->
+    </section>
 
     <!-- Navidad (#navidad es el destino del botón "Ver colección" del inicio) -->
     <section id="navidad" class="collection" aria-labelledby="navidad-titulo">
