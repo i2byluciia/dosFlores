@@ -464,6 +464,7 @@ a {
   transition: background var(--transicion);
 }
 .icon-btn { cursor: pointer; }
+a.icon-btn { text-decoration: none; }
 .icon-btn:hover { background: var(--hover-bg); }
 
 /* Interruptor de tema con forma de vela: apagada (con humo) en claro y encendida en oscuro
@@ -959,6 +960,24 @@ a {
   text-transform: uppercase;
   color: var(--heading);
 }
+/* Dibujo de línea de cada colección (inicio): toma el color de los títulos en claro y en oscuro */
+.card__ilustracion {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 4 / 3;
+  background: color-mix(in srgb, var(--surface-media) 70%, transparent);
+  color: var(--heading);
+}
+.card__ilustracion svg {
+  width: 52%;
+  height: auto;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.card__ilustracion .relleno { fill: currentColor; stroke: none; }
 .card__title { font-size: 1.6rem; }
 .card__text { font-size: 0.95rem; }
 /* El botón siempre queda abajo, aunque los textos tengan distinta longitud.
@@ -1700,6 +1719,7 @@ a {
   .card { flex: 0 0 calc((100% - 3 * var(--espacio-m)) / 4); }
   /* En pages/coleccion.html la columna del menú resta ancho: 3 por fila */
   .collections-list .card { flex-basis: calc((100% - 2 * var(--espacio-m)) / 3); }
+  .catalog__grid--colecciones .card { flex-basis: calc((100% - 2 * var(--espacio-m)) / 3); }
 }
 
 /* Escritorio (≥ 64rem): 3 tarjetas de novedades visibles */
