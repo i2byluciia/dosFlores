@@ -116,20 +116,43 @@
 
         <!-- Galería: foto principal (vela apagada) y miniaturas (encendida, detalle, tamaño en la mano…) -->
         <div class="producto__galeria">
-          <!-- PENDIENTE: fotos de Caramelo Cremoso en su tarro de escayola. Cuando las tengáis, copiad la galería
-               de arbol.html y cambiad las rutas (assets/img/velas/caramelo/…). Originales en flores/Fotos/Velas/Caramelo_Cremoso/. -->
-          <div class="producto__foto candle-photo foto-pendiente">
-            <img class="foto-pendiente__marca" src="../assets/img/logo.svg" alt="" width="64" height="64">
-            <span class="foto-pendiente__aviso">Fotografía próximamente</span>
+          <!-- Foto principal: al pulsarla se abre en grande (visor de fotos en main.js, sección 6).
+               Apagada en modo claro y encendida en modo oscuro (las cambia el CSS). Las encendidas están hechas con Gemini
+               a partir de las fotos reales (en flores/Fotos/Web/Caramelo_para_Gemini/).
+               Originales en flores/Fotos/Velas/Caramelo_Cremoso/ (caramelo = PC150010, caramelo-1 = PC150028, caramelo-2 = PC150018),
+               recortadas a cuadrado y con el color un poco más cálido. -->
+          <button class="producto__ampliar" type="button" aria-label="Ampliar la foto de Caramelo Cremoso"
+                  data-ampliar="../assets/img/velas/caramelo/caramelo-1200.webp" data-ampliar-oscuro="../assets/img/velas/caramelo/caramelo-encendida-1200.webp" data-ampliar-alt="Vela Caramelo Cremoso de Dos Flores: tarro blanco de escayola con rayas, cera de color melocotón y mecha de madera, con la tapa abierta y la tarjeta colgada">
+            <span class="producto__foto candle-photo">
+              <img class="vela--apagada" src="../assets/img/velas/caramelo/caramelo-600.webp" srcset="../assets/img/velas/caramelo/caramelo-600.webp 600w, ../assets/img/velas/caramelo/caramelo-1200.webp 1200w" sizes="(min-width: 64rem) 34rem, 92vw" alt="Vela Caramelo Cremoso de Dos Flores: tarro blanco de escayola con rayas, cera de color melocotón y mecha de madera, con la tapa abierta y la tarjeta colgada" width="1200" height="1200">
+              <img class="vela--encendida" src="../assets/img/velas/caramelo/caramelo-encendida-600.webp" srcset="../assets/img/velas/caramelo/caramelo-encendida-600.webp 600w, ../assets/img/velas/caramelo/caramelo-encendida-1200.webp 1200w" sizes="(min-width: 64rem) 34rem, 92vw" alt="" width="1200" height="1200">
+            </span>
+            <span class="producto__lupa" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5M11 8v6M8 11h6"/></svg></span>
+          </button>
+          <div class="producto__miniaturas">
+            <button class="producto__ampliar" type="button" aria-label="Ampliar esta foto"
+                    data-ampliar="../assets/img/velas/caramelo/caramelo-1-1200.webp" data-ampliar-oscuro="../assets/img/velas/caramelo/caramelo-1-encendida-1200.webp" data-ampliar-alt="Caramelo Cremoso con la tapa puesta y la tarjeta atada con cordel a la bolita de la tapa">
+              <span class="producto__foto candle-photo">
+                <img class="vela--apagada" src="../assets/img/velas/caramelo/caramelo-1-600.webp" srcset="../assets/img/velas/caramelo/caramelo-1-600.webp 600w, ../assets/img/velas/caramelo/caramelo-1-1200.webp 1200w" sizes="(min-width: 64rem) 34rem, 92vw" alt="Caramelo Cremoso con la tapa puesta y la tarjeta atada con cordel a la bolita de la tapa" width="1200" height="1200" loading="lazy">
+                <img class="vela--encendida" src="../assets/img/velas/caramelo/caramelo-1-encendida-600.webp" srcset="../assets/img/velas/caramelo/caramelo-1-encendida-600.webp 600w, ../assets/img/velas/caramelo/caramelo-1-encendida-1200.webp 1200w" sizes="(min-width: 64rem) 34rem, 92vw" alt="" width="1200" height="1200" loading="lazy">
+              </span>
+            </button>
+            <button class="producto__ampliar" type="button" aria-label="Ampliar esta foto"
+                    data-ampliar="../assets/img/velas/caramelo/caramelo-2-1200.webp" data-ampliar-oscuro="../assets/img/velas/caramelo/caramelo-2-encendida-1200.webp" data-ampliar-alt="Detalle de la cera de color melocotón y la mecha de madera de Caramelo Cremoso">
+              <span class="producto__foto candle-photo">
+                <img class="vela--apagada" src="../assets/img/velas/caramelo/caramelo-2-600.webp" srcset="../assets/img/velas/caramelo/caramelo-2-600.webp 600w, ../assets/img/velas/caramelo/caramelo-2-1200.webp 1200w" sizes="(min-width: 64rem) 34rem, 92vw" alt="Detalle de la cera de color melocotón y la mecha de madera de Caramelo Cremoso" width="1200" height="1200" loading="lazy">
+                <img class="vela--encendida" src="../assets/img/velas/caramelo/caramelo-2-encendida-600.webp" srcset="../assets/img/velas/caramelo/caramelo-2-encendida-600.webp 600w, ../assets/img/velas/caramelo/caramelo-2-encendida-1200.webp 1200w" sizes="(min-width: 64rem) 34rem, 92vw" alt="" width="1200" height="1200" loading="lazy">
+              </span>
+            </button>
           </div>
         </div>
 
         <div class="producto__info">
           <p class="card__tag">Colección Otoño</p>
           <h1 id="producto-titulo" class="producto__nombre">Caramelo Cremoso</h1>
-          <!-- PENDIENTE: precio (cuando lo tengáis, «Precio: X€» como en las otras fichas) -->
-          <p class="producto__precio">Precio: próximamente</p>
-          <p class="producto__disponible">Próximamente</p>
+          <p class="producto__precio">Precio: 10€</p>
+          <!-- Edición limitada: actualizad el número cuando se vendan. Cuando no quede ninguna: «Agotada». -->
+          <p class="producto__disponible">Edición limitada · quedan 4</p>
           <p class="producto__desc">Dulce y envolvente, con el aroma de un caramelo cremoso recién hecho. Viene en un tarro de escayola con tapa, hecho a mano.</p>
 
           <div class="producto__acciones">
