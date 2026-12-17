@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Un pequeño deseo, vela decorativa de margarita · Dos Flores</title>
+  <meta name="description" content="Un pequeño deseo, vela decorativa artesanal de Dos Flores con forma de margarita y aroma floral. Viene en su tarjeta, lista para regalar.">
+  <!-- Dirección "oficial" de esta página para Google (cambiadla si pasáis a dominio propio) -->
+  <link rel="canonical" href="https://dosfloresaromas.es/pages/un-pequeno-deseo.html">
+  <!-- Vista previa al compartir el enlace (WhatsApp, Instagram, Facebook…): protocolo Open Graph.
+       Las direcciones deben ser completas (https://…). Si cambiáis a un dominio propio, cambiad
+       "https://dosfloresaromas.es" por el dominio nuevo en og:url y og:image de cada página. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Dos Flores">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="Un pequeño deseo, vela decorativa de margarita · Dos Flores">
+  <meta property="og:description" content="Un pequeño deseo, vela decorativa artesanal de Dos Flores con forma de margarita y aroma floral. Viene en su tarjeta, lista para regalar.">
+  <meta property="og:url" content="https://dosfloresaromas.es/pages/un-pequeno-deseo.html">
+  <meta property="og:image" content="https://dosfloresaromas.es/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dos Flores, velas aromáticas hechas a mano: vela decorativa con forma de margarita">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- EJEMPLO: noindex mientras tenga datos [PENDIENTE]. Bórralo cuando la ficha esté completa. -->
+  <meta name="robots" content="noindex">
+
+  <!-- Favicon con dos versiones (assets/img/): el navegador elige según su propio modo.
+       · favicon_negro.svg  → para pestañas claras
+       · favicon_blanco.svg → para pestañas oscuras
+       Sigue el modo del navegador/sistema, no el botón de la web. -->
+  <!-- Respaldo en PNG para navegadores que no muestran favicons SVG (p. ej. Safari).
+       Va ANTES de los SVG: los navegadores que entienden SVG usan los de abajo. -->
+  <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon_negro.svg" media="(prefers-color-scheme: light)">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/favicon_blanco.svg" media="(prefers-color-scheme: dark)">
+  <!-- Icono para la pantalla de inicio del iPhone (180x180 px, hecho a partir de flores/Marca/Logo/RedesSociales_Logo.png) -->
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+
+  <!-- Tipografías alojadas en la propia web (assets/fonts/).
+       La precarga avisa al navegador de las que se ven en la primera pantalla.
+       La definición de cada fuente (@font-face) está al principio de styles.css. -->
+  <link rel="preload" href="../assets/fonts/allura-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/montserrat-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Tema claro/oscuro: aplica la elección guardada ANTES de pintar la página,
+       para que no haya un parpadeo del tema equivocado al cargar. -->
+  <script>
+    try {
+      var tema = localStorage.getItem('dosflores-tema');
+      if (tema === 'dark' || tema === 'light') document.documentElement.setAttribute('data-theme', tema);
+    } catch (e) { /* sin almacenamiento: se sigue el tema del sistema */ }
+  </script>
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="nav-container">
+
+      <!-- Logo: sustituir por el logo real en la Fase 5 -->
+      <a class="logo" href="../index.html" aria-label="Dos Flores, ir al inicio">
+        <img src="../assets/img/logo.svg" alt="Logotipo de Dos Flores" width="64" height="64">
+      </a>
+
+      <!-- Botón del menú móvil (la lógica se añade en la Fase 4) -->
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="visually-hidden">Abrir menú</span>
+        <span class="nav-toggle__icon" aria-hidden="true"></span>
+      </button>
+
+      <!-- Navegación principal: solo los enlaces marcados "nav" en el boceto -->
+      <nav id="menu-principal" class="main-nav" aria-label="Navegación principal">
+        <ul>
+          <li><a href="../pages/coleccion.html">Colecciones</a></li>
+          <li><a href="../pages/historia.html">Nuestra historia</a></li>
+          <li><a href="como-pedir.html">Cómo pedir</a></li>
+        </ul>
+      </nav>
+
+      <!-- Acciones de la derecha -->
+      <div class="nav-actions">
+        <a class="icon-btn" href="https://www.instagram.com/dosfloresaromas/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Dos Flores (se abre en una pestaña nueva)">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="0.9" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <!-- Interruptor de modo claro/oscuro con forma de vela (apagada = claro, encendida = oscuro).
+             El texto del aria-label lo actualiza main.js según el tema activo. -->
+        <button class="icon-btn theme-toggle" type="button" aria-label="Activar modo oscuro">
+          <svg class="vela-icono" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="vela-icono__humo" d="M12 7.5c-1.2-1-1.2-2 0-3s1.2-2 0-3"/><path class="vela-icono__llama" d="M12 2.5c1.6 1.9 2.4 3.3 2.4 4.4a2.4 2.4 0 0 1-4.8 0c0-1.1.8-2.5 2.4-4.4z" fill="#E8A04B" stroke="none"/><path d="M12 11V9.3"/><rect x="7.5" y="11" width="9" height="10.5" rx="1.5"/></svg>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- FICHA DE PRODUCTO (EJEMPLO / PLANTILLA)
+         Enlazada desde los botones "Ver vela" del inicio y de Colecciones. Lo que falta está marcado [PENDIENTE].
+         Para crear la ficha de otra vela: copia este archivo, cambia el nombre (ej. navidad-nombre.html) y los datos.
+         Fotos en assets/img/velas/ (cuadradas, unos 1200×1200 px). -->
+    <article class="producto" aria-labelledby="producto-titulo">
+
+      <nav class="migas" aria-label="Estás en">
+        <ol>
+          <li><a href="coleccion.html">Colecciones</a></li>
+          <li><a href="coleccion.html#esenciales-decorativas">Esenciales</a></li>
+          <li aria-current="page">Un pequeño deseo</li>
+        </ol>
+      </nav>
+
+      <div class="producto__grid">
+
+        <!-- Galería: foto principal (vela apagada) y miniaturas (encendida, detalle, tamaño en la mano…) -->
+        <div class="producto__galeria">
+          <!-- Foto principal: al pulsarla se abre en grande (visor de fotos en main.js, sección 6).
+               Apagada en modo claro y encendida en modo oscuro (las cambia el CSS). Las encendidas
+               están hechas con Gemini a partir de las fotos reales.
+               Originales en flores/Fotos/Velas/Margarita/ (seleccionadas en flores/Fotos/Web/Seleccionadas_17-12/Margarita/; versiones de modo oscuro en flores/Fotos/Web/Margarita_para_Gemini/17-12/). -->
+          <button class="producto__ampliar" type="button" aria-label="Ampliar la foto de Un pequeño deseo"
+                  data-ampliar="../assets/img/velas/margarita/margarita-1200.webp" data-ampliar-oscuro="../assets/img/velas/margarita/margarita-encendida-1200.webp" data-ampliar-alt="Vela Un pequeño deseo de Dos Flores: vela decorativa de cera blanca con forma de margarita y centro naranja">
+            <span class="producto__foto candle-photo">
+              <img class="vela--apagada" src="../assets/img/velas/margarita/margarita-600.webp" srcset="../assets/img/velas/margarita/margarita-600.webp 600w, ../assets/img/velas/margarita/margarita-1200.webp 1200w" sizes="(min-width: 64rem) 34rem, 92vw" alt="Vela Un pequeño deseo de Dos Flores: vela decorativa de cera blanca con forma de margarita y centro naranja" width="1200" height="1200">
+              <img class="vela--encendida" src="../assets/img/velas/margarita/margarita-encendida-600.webp" srcset="../assets/img/velas/margarita/margarita-encendida-600.webp 600w, ../assets/img/velas/margarita/margarita-encendida-1200.webp 1200w" sizes="(min-width: 64rem) 34rem, 92vw" alt="" width="1200" height="1200">
+            </span>
+            <span class="producto__lupa" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5M11 8v6M8 11h6"/></svg></span>
+          </button>
+          <div class="producto__miniaturas">
+            <button class="producto__ampliar" type="button" aria-label="Ampliar esta foto"
+                    data-ampliar="../assets/img/velas/margarita/margarita-1-1200.webp" data-ampliar-oscuro="../assets/img/velas/margarita/margarita-1-encendida-1200.webp" data-ampliar-alt="Un pequeño deseo sobre su tarjeta, atada con cordel">
+              <span class="producto__foto candle-photo">
+                <img class="vela--apagada" src="../assets/img/velas/margarita/margarita-1-600.webp" srcset="../assets/img/velas/margarita/margarita-1-600.webp 600w, ../assets/img/velas/margarita/margarita-1-1200.webp 1200w" sizes="(min-width: 64rem) 34rem, 92vw" alt="Un pequeño deseo sobre su tarjeta, atada con cordel" width="1200" height="1200" loading="lazy">
+                <img class="vela--encendida" src="../assets/img/velas/margarita/margarita-1-encendida-600.webp" srcset="../assets/img/velas/margarita/margarita-1-encendida-600.webp 600w, ../assets/img/velas/margarita/margarita-1-encendida-1200.webp 1200w" sizes="(min-width: 64rem) 34rem, 92vw" alt="" width="1200" height="1200" loading="lazy">
+              </span>
+            </button>
+            <button class="producto__ampliar" type="button" aria-label="Ampliar esta foto"
+                    data-ampliar="../assets/img/velas/margarita/margarita-2-1200.webp" data-ampliar-oscuro="../assets/img/velas/margarita/margarita-2-encendida-1200.webp" data-ampliar-alt="Un pequeño deseo dentro de su tarjeta de regalo, cerrada con un lazo de cordel">
+              <span class="producto__foto candle-photo">
+                <img class="vela--apagada" src="../assets/img/velas/margarita/margarita-2-600.webp" srcset="../assets/img/velas/margarita/margarita-2-600.webp 600w, ../assets/img/velas/margarita/margarita-2-1200.webp 1200w" sizes="(min-width: 64rem) 34rem, 92vw" alt="Un pequeño deseo dentro de su tarjeta de regalo, cerrada con un lazo de cordel" width="1200" height="1200" loading="lazy">
+                <img class="vela--encendida" src="../assets/img/velas/margarita/margarita-2-encendida-600.webp" srcset="../assets/img/velas/margarita/margarita-2-encendida-600.webp 600w, ../assets/img/velas/margarita/margarita-2-encendida-1200.webp 1200w" sizes="(min-width: 64rem) 34rem, 92vw" alt="" width="1200" height="1200" loading="lazy">
+              </span>
+            </button>
+          </div>
+        </div>
+
+        <div class="producto__info">
+          <p class="card__tag">Esenciales</p>
+          <h1 id="producto-titulo" class="producto__nombre">Un pequeño deseo</h1>
+          <p class="producto__precio">Precio: 3€</p>
+          <p class="producto__disponible">Disponible</p>
+          <p class="producto__desc">Una pequeña margarita de cera, hecha a mano en molde, con aroma a flores blancas. Viene dentro de su tarjeta, lista para regalar: enciéndela y pide un deseo.</p>
+
+          <div class="producto__acciones">
+            <a class="btn" href="https://www.instagram.com/dosfloresaromas/" data-ig-dm target="_blank" rel="noopener noreferrer">Pedir por Instagram</a>
+            <a class="btn btn--outline" href="como-pedir.html">Cómo pedir</a>
+          </div>
+
+          <h2 class="producto__subtitulo">El aroma</h2>
+          <dl class="producto__datos">
+            <dt>Familia olfativa</dt><dd>Floral</dd>
+            <dt>Notas</dt><dd>SALIDA: pomelo, fresas, hojas de violeta <br> CORAZÓN: violeta, gardenia, jazmín <br> FONDO: maderas blancas, vainilla, almizcle</dd>
+          </dl>
+
+          <h2 class="producto__subtitulo">Detalles</h2>
+          <dl class="producto__datos">
+            <dt>Formato</dt><dd>Vela decorativa hecha en molde, en tarjeta de regalo</dd>
+            <dt>Peso neto</dt><dd>18 g</dd>
+            <!-- PENDIENTE: «Medidas» (ancho × alto), «Cera», «Mecha» y «Duración aproximada». Copiad el formato de arbol.html. -->
+          </dl>
+
+          <h2 class="producto__subtitulo">Uso y seguridad</h2>
+          <ul class="producto__avisos">
+            <li>No la dejes encendida sin vigilancia.</li>
+            <li>Mantenla fuera del alcance de niños y mascotas.</li>
+            <li>Úsala siempre sobre una base o plato resistente al calor, más ancho que la vela.</li>
+          </ul>
+          <!-- Igual que la tarjeta (Etiquetas/Velas/Margarita/). Fragancia Daisy al 7,2 % (1,3 g en 18 g), calculado el 14/12 con la FDS.
+               Si sube al 9 % o más, pasa a H317 con pictograma y «Atención»: recalcular. -->
+          <p class="producto__alergenos">Nocivo para los organismos acuáticos, con efectos duraderos. Evitar su liberación al medio ambiente. Eliminar el contenido y el recipiente conforme a la normativa vigente. Contiene 1-(1,2,3,4,5,6,7,8-octahidro-2,3,8,8-tetrametil-2-naftil)etanona (OTNE). Puede provocar una reacción alérgica.</p>
+          <p><a href="uso-y-seguridad.html">Todas las recomendaciones de uso y seguridad</a></p>
+
+          <!-- Obligatorio al vender online (Reglamento europeo de seguridad de los productos, GPSR) -->
+          <h2 class="producto__subtitulo">Fabricante</h2>
+          <p class="producto__fabricante">Lucía y Nerea Flores · Parla (Madrid) · <a href="mailto:dosfloresaromas@gmail.com">dosfloresaromas@gmail.com</a></p>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <!-- PIE: marca arriba (logo, frase y redes) y debajo tres columnas de enlaces.
+         Para añadir un enlace, copia un <li> en su columna. Mismo pie en todas las páginas:
+         si lo cambias aquí, cámbialo en las demás (las rutas cambian según la carpeta). -->
+    <div class="footer-container">
+
+      <div class="footer__marca">
+        <a class="footer__logo" href="../index.html" aria-label="Dos Flores, ir al inicio">
+          <img src="../assets/img/logo.svg" alt="" width="96" height="96" loading="lazy">
+        </a>
+        <p class="footer__frase">Velas aromáticas hechas a mano</p>
+        <div class="footer__contact">
+          <a class="footer__social" href="https://www.instagram.com/dosfloresaromas/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Dos Flores (se abre en una pestaña nueva)">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="0.9" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a class="footer__social" href="mailto:dosfloresaromas@gmail.com" aria-label="Escribir un correo a Dos Flores">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7.5l8 6 8-6"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__cols">
+      <nav class="footer__col" aria-labelledby="pie-comprar">
+        <h2 id="pie-comprar" class="footer__heading">Comprar</h2>
+        <ul>
+          <li><a href="coleccion.html">Colecciones</a></li>
+          <li><a href="como-pedir.html">Cómo pedir</a></li>
+          <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+          <li><a href="condiciones-venta.html#devoluciones">Devoluciones</a></li>
+          <li><a href="uso-y-seguridad.html">Uso y seguridad</a></li>
+        </ul>
+      </nav>
+      <nav class="footer__col" aria-labelledby="pie-conocenos">
+        <h2 id="pie-conocenos" class="footer__heading">Conócenos</h2>
+        <ul>
+          <li><a href="historia.html">Nuestra historia</a></li>
+          <li><a href="como-pedir.html#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+      <nav class="footer__col" aria-labelledby="pie-legal">
+        <h2 id="pie-legal" class="footer__heading">Legal</h2>
+        <ul>
+          <li><a href="aviso-legal.html">Aviso legal</a></li>
+          <li><a href="privacidad.html">Privacidad</a></li>
+          <li><a href="cookies.html">Cookies</a></li>
+          <li><a href="condiciones-venta.html">Condiciones de venta</a></li>
+          <li><a href="condiciones-venta.html#formulario-desistimiento">Formulario de desistimiento</a></li>
+        </ul>
+      </nav>
+      </div>
+
+      <p class="footer__credits">© <span id="anio">2026</span> Dos Flores · Diseño y desarrollo por Lucía Campos</p>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>
